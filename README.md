@@ -39,10 +39,12 @@ python -m pytest
 | Atika Tariq | (SWEN241101056) |
 
 
+## Changelog
 
 
-
-\## Changelog
-
-(To be updated in the final release)
-
+### v1.0.0
+- docs: baseline analysis, UML diagrams, smells table corrected (#2)
+- refactor: replaced magic numbers with named constants (#3)
+- refactor: extracted _norwegian_blue_speed() from speed() (#4)
+- refactor: replaced type code with subclasses (#5)
+- refactor: replaced conditionals with polymorphism, added factory (#6)
